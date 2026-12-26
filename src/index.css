@@ -1,0 +1,135 @@
+
+* {
+     box-sizing: border-box;
+}
+
+body {
+     margin: 0;
+     background: #F2F0E6;
+     color: #30302D;
+     font-family: sans-serif;
+}
+
+.App {
+     width: min(100% - 36px, 350px);
+     margin: 0 auto;
+     padding-top: 20px;
+}
+
+header {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 15px 0px;
+     /* border-radius: 15px;
+     background-color: #ddd;
+     margin-bottom: 15px; */
+}
+
+header h2 {
+     margin: 0;
+     font-size: 32px;
+     font-weight: 750;
+     /* color: steelblue;
+     background-color: #F2F0E6; */
+}
+
+header span {
+     color: #77766F;
+     font-size: 16px;
+     display: flex;
+     height: 100%;
+     align-items: end;
+     border: #77766F 1px solid;
+     padding: 2px 6px;
+     border-radius: 5px;
+}
+
+header strong {
+     color: #30302D;
+     /* font-size: 17px; */
+     margin-left: 5px;
+     padding: 0;
+}
+
+.flashcard {
+     min-height: 00px;
+     display: grid;
+     place-items: center;
+     background: steelblue;
+     color: white;
+     border-radius: 15px;
+     margin-bottom: 15px;
+     padding: 30px;
+}
+
+.flashcard h3 {
+     margin: 0;
+     font-size: 24px;
+     font-weight: 700;
+     color: white;
+     color: color-mix(in srgb, white , steelblue 5%);
+}
+
+.answers {
+     display: grid;
+     grid-template-columns: repeat(1, 1fr);
+     gap: 10px;
+     counter-reset: options;
+}
+
+.answers button {
+     /* min-height: 54px; */
+     display: flex;
+     gap: 5px;
+     padding: 10px;
+     border: none;
+     border-radius: 9px;
+     background: #ddd;
+     color: #30302D;
+     font: inherit;
+     font-size: 14px;
+     font-weight: 550;
+     cursor: pointer;
+     transition: 150ms ease;
+     text-align: left;
+}
+
+.answers button:hover {
+     background: #30302D;
+     color: #F2F0E6;
+     border-color: #30302D;
+}
+
+.answers button:active {
+     background-color: #53534f;
+}
+.answers button::before {
+     counter-increment: options;
+     content: counter(options, upper-alpha) ". ";
+     font-weight: 700;
+
+}
+
+.game-hint {
+     margin-top: 24px;
+     color: #77766F;
+     font-size: 12px;
+     line-height: 1.6;
+}
+
+code {
+     background: #ddd;
+     padding: 2px 6px;
+     border-radius: 4px;
+     font-family: monospace;
+}
+
+.incorrect {
+     background-color: #ff4d4d !important;
+     color: white !important;
+}
+.correct {
+     background-color: #4CAF50 !important;
+     color: white !important;
+}
